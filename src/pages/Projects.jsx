@@ -42,6 +42,28 @@ const projects = [
     categories: ["Web", "Mobile", "AI", "Backend"],
   },
   {
+    title: "FinFlow — Financial Dashboard",
+    description:
+      "Full-stack personal finance management platform with a modern Next.js & TypeScript frontend and a NestJS backend. Features include JWT + Google OAuth authentication, transaction tracking, budget management, financial reports, VNPay payment integration, Cloudinary file uploads, Redis caching, and real-time notifications.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "NestJS",
+      "PostgreSQL",
+      "Prisma",
+      "Redis",
+      "JWT",
+      "Google OAuth",
+      "VNPay",
+      "Cloudinary",
+    ],
+    githubLink: "https://github.com/nhathao512/FinFlow-FE",
+    githubBackendLink: "https://github.com/nhathao512/FinFlow-BE",
+    image: "/images/finflow.png",
+    featured: true,
+    categories: ["Web", "Backend"],
+  },
+  {
     title: "Online Store",
     description:
       "E-commerce platform focused on product browsing, order flow, and maintainable backend APIs. The project combines Angular, Spring Boot, MySQL, and Docker to practice a production-style full-stack architecture.",
@@ -226,19 +248,36 @@ export const Projects = () => {
               ))}
             </div>
 
-            <a
-              href={project.githubLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group mt-5 inline-flex items-center gap-2 font-medium text-cyan-300 transition-colors hover:text-cyan-200"
-            >
-              <Github size={18} />
-              <span>View on GitHub</span>
-              <ArrowUpRight
-                size={16}
-                className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-              />
-            </a>
+            <div className="mt-5 flex flex-wrap gap-4">
+              <a
+                href={project.githubLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-2 font-medium text-cyan-300 transition-colors hover:text-cyan-200"
+              >
+                <Github size={18} />
+                <span>{project.githubBackendLink ? "Frontend Repo" : "View on GitHub"}</span>
+                <ArrowUpRight
+                  size={16}
+                  className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                />
+              </a>
+              {project.githubBackendLink && (
+                <a
+                  href={project.githubBackendLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-2 font-medium text-violet-300 transition-colors hover:text-violet-200"
+                >
+                  <Github size={18} />
+                  <span>Backend Repo</span>
+                  <ArrowUpRight
+                    size={16}
+                    className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                  />
+                </a>
+              )}
+            </div>
           </article>
         ))}
       </div>
