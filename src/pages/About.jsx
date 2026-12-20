@@ -1,29 +1,48 @@
-import { Briefcase, Code, GraduationCap, Heart } from "lucide-react";
+import { Award, Briefcase, GraduationCap, Heart } from "lucide-react";
 
 export const About = () => {
   const timeline = [
     {
+      title: "FPT IS Company Limited — Branch in HCMC",
+      meta: "Aug 2026 - Nov 2026",
+      subtitle: "Mobile Application Developer Intern",
+      description:
+        "Analyzed architecture and business workflows of B2B pharmaceutical Sales App and Visit App. Explored Laravel (PHP) MVC backend with MySQL and Composer, improved Role-Based Access Control (RBAC) across mobile apps, and debugged permission APIs using Postman and Flutter tools.",
+      icon: Briefcase,
+    },
+    {
+      title: "Texpo Technology Solution Company Limited",
+      meta: "Jun 2025 - Aug 2025",
+      subtitle: "Mobile & Web Developer Intern",
+      description:
+        "Built and maintained mobile features using Flutter (Dart) and customized ASP.NET WebForms modules (ASCX, JavaScript, C#). Improved legacy web UI behavior, integrated frontend-backend APIs, and collaborated using Git.",
+      icon: Briefcase,
+    },
+    {
       title: "Ton Duc Thang University",
-      meta: "2022 - 2026",
-      subtitle: "Bachelor of Software Engineering",
-      description: "Expected graduation in 2026.",
+      meta: "Oct 2022 - Apr 2026",
+      subtitle: "Bachelor of Software Engineering • GPA: 3.1/4.0",
+      description:
+        "Completed Software Engineering degree with strong foundations in full-stack web, mobile development, design patterns, and AI-assisted workflows.",
       icon: GraduationCap,
     },
+  ];
+
+  const honorsAndCerts = [
     {
-      title: "Web Development",
-      meta: "1+ Year",
-      subtitle: "Full-stack applications",
-      description:
-        "Developed applications for education and commerce using React, Angular, Spring Boot, Node.js, and modern API patterns.",
-      icon: Code,
+      title: "Academic Achievement Scholarship",
+      meta: "2025 - 2026",
+      desc: "Excellent grade scholarship for the first semester at Ton Duc Thang University.",
     },
     {
-      title: "Mobile Development",
-      meta: "Flutter",
-      subtitle: "Cross-platform apps",
-      description:
-        "Built mobile applications with Flutter, Dart, Firebase, Firestore, and cloud functions.",
-      icon: Briefcase,
+      title: "Honor Roll of Academic & Training Achievements",
+      meta: "2024 - 2025 & 2025 - 2026",
+      desc: "Recognized on the first-semester honor roll for two consecutive academic years.",
+    },
+    {
+      title: "English Certificate B2 (Aptis ESOL)",
+      meta: "2023",
+      desc: "Score: 157/200 — Effective communication and technical documentation reading.",
     },
   ];
 
@@ -51,14 +70,16 @@ export const About = () => {
       <section className="scroll-reveal rounded-lg border border-white/10 bg-slate-900/65 p-5 shadow-2xl shadow-slate-950/20 backdrop-blur-xl sm:p-8">
         <h1 className="mb-5 text-3xl font-bold text-cyan-300 sm:text-4xl">About Me</h1>
         <p className="max-w-4xl text-base leading-relaxed text-gray-300 sm:text-lg">
-          I am a passionate{" "}
-          <span className="font-semibold text-cyan-200">software engineering student</span> at{" "}
-          <span className="font-semibold text-cyan-200">Ton Duc Thang University</span>, graduating
-          in 2026. With a strong interest in applying{" "}
-          <span className="font-semibold text-cyan-200">technology and AI</span> to solve real-world
-          problems, I aspire to become a skilled{" "}
-          <span className="font-semibold text-cyan-200">full-stack developer</span> who contributes
-          to useful, polished, and reliable products.
+          I am a recent{" "}
+          <span className="font-semibold text-cyan-200">Software Engineering graduate</span> from{" "}
+          <span className="font-semibold text-cyan-200">Ton Duc Thang University</span> (GPA:
+          3.1/4.0) with hands-on internship experience at{" "}
+          <span className="font-semibold text-cyan-200">FPT IS</span> and{" "}
+          <span className="font-semibold text-cyan-200">Texpo Technology Solution</span>. I am eager
+          to grow as a <span className="font-semibold text-cyan-200">Software Engineer</span>,
+          leveraging full-stack web, mobile, and{" "}
+          <span className="font-semibold text-cyan-200">AI</span> workflows to build high-quality,
+          innovative products.
         </p>
       </section>
 
@@ -93,6 +114,27 @@ export const About = () => {
               </div>
             );
           })}
+        </div>
+      </section>
+
+      <section className="scroll-reveal rounded-lg border border-white/10 bg-slate-900/65 p-5 shadow-2xl shadow-slate-950/20 backdrop-blur-xl sm:p-8">
+        <h2 className="mb-6 flex items-center gap-3 text-2xl font-semibold text-cyan-300">
+          <Award size={26} />
+          Honors & Certifications
+        </h2>
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {honorsAndCerts.map((item) => (
+            <div
+              key={item.title}
+              className="rounded-lg border border-white/10 bg-white/5 p-4 transition-colors hover:bg-white/10"
+            >
+              <span className="mb-2 inline-block rounded-lg border border-cyan-300/20 bg-cyan-300/10 px-2.5 py-0.5 text-xs font-medium text-cyan-200">
+                {item.meta}
+              </span>
+              <h3 className="mb-2 text-base font-semibold text-white">{item.title}</h3>
+              <p className="text-sm leading-relaxed text-gray-400">{item.desc}</p>
+            </div>
+          ))}
         </div>
       </section>
 

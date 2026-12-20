@@ -1,12 +1,12 @@
 export const profileData = {
   name: "Võ Nhật Hào",
-  title: "Software Engineering Student at Ton Duc Thang University | 2026 Graduation",
+  title: "Software Developer | Software Engineering Graduate (TDTU)",
   about:
-    "Final-year Software Engineering student, soon-to-be graduate and aspiring full-stack developer, with 1 year of experience building web applications for the education industry. My ambition is to leverage technology and AI to transform traditional software development practices.",
+    "Recent Software Engineering graduate with hands-on experience in full-stack web and mobile development. Eager to grow as a Software Engineer, leveraging both web and mobile development skills to build innovative, AI-powered solutions.",
   contact: {
     email: "vonhathao.it@gmail.com",
-    phone: "+84 334 944 908",
-    location: "Ho Chi Minh, Vietnam",
+    phone: "+84 342 275 314",
+    location: "Cu Chi District, Ho Chi Minh City",
   },
   services: [
     {

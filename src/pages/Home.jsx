@@ -18,30 +18,30 @@ export const Home = () => {
   ];
 
   const featuredSkills = [
-    { name: "React", focus: "Interactive web UI", icon: Code2 },
-    { name: "Spring Boot", focus: "Backend APIs", icon: ServerCog },
-    { name: "Flutter", focus: "Mobile apps", icon: Smartphone },
-    { name: "Firebase", focus: "Realtime features", icon: Database },
+    { name: "Next.js & React", focus: "Interactive web UI", icon: Code2 },
+    { name: "Spring Boot", focus: "Backend APIs & RBAC", icon: ServerCog },
+    { name: "Flutter", focus: "Cross-platform mobile", icon: Smartphone },
+    { name: "Python / FastAPI", focus: "AI-powered services", icon: Database },
   ];
 
   const featuredProjects = [
     {
       name: "Smart Job Finder",
-      tech: "Spring Boot, Next.js, Flutter, AI/ML, AWS",
+      tech: "Spring Boot, Next.js, Flutter, Python/FastAPI, Redis, Docker",
       link: "/projects",
     },
     {
-      name: "Homeify Mobile App",
-      tech: "Flutter, Dart, Firebase",
+      name: "E-Commerce System",
+      tech: "Spring Boot, ReactJS, MongoDB, WebSocket (STOMP), Design Patterns",
       link: "/projects",
     },
   ];
 
   const techHighlights = [
     "Full-stack web development",
-    "Mobile app development",
-    "Cloud and Firebase integration",
-    "REST API design",
+    "Mobile app development (Flutter)",
+    "AI-powered features (FastAPI)",
+    "REST API & RBAC architecture",
   ];
 
   return (
@@ -58,10 +58,11 @@ export const Home = () => {
         </h1>
 
         <p className="mt-5 max-w-3xl text-base leading-relaxed text-gray-300 sm:text-lg">
-          Final-year <span className="font-semibold text-cyan-200">Software Engineering</span>{" "}
-          student at <span className="font-semibold text-cyan-200">Ton Duc Thang University</span>,
-          graduating in 2026. I build practical full-stack web applications and mobile apps with a
-          strong interest in AI-powered product experiences.
+          Recent <span className="font-semibold text-cyan-200">Software Engineering</span> graduate
+          from <span className="font-semibold text-cyan-200">Ton Duc Thang University</span> with
+          hands-on experience in full-stack web and mobile development. I build innovative,{" "}
+          <span className="font-semibold text-cyan-200">AI-powered</span> software solutions across
+          web, mobile, and backend systems.
         </p>
 
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">

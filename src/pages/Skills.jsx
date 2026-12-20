@@ -7,24 +7,37 @@ export const Skills = () => {
       category: "Frontend Development",
       icon: MonitorSmartphone,
       skills: [
-        { name: "React", projects: ["BAANHEM Shopping", "E-Commerce System"] },
-        { name: "Angular", projects: ["Online Store"] },
-        { name: "Tailwind CSS", projects: ["BAANHEM Shopping"] },
-        { name: "HTML/CSS", projects: ["All Projects"] },
-        { name: "JavaScript", projects: ["All Projects"] },
+        {
+          name: "Next.js & ReactJS",
+          projects: ["Smart Job Finder", "FinFlow", "E-Commerce System"],
+        },
+        {
+          name: "TypeScript & JavaScript (ES6+)",
+          projects: ["Smart Job Finder", "FinFlow", "All Projects"],
+        },
+        { name: "AngularJS", projects: ["Online Store"] },
+        { name: "ASP.NET WebForms (ASCX)", projects: ["Texpo Internship"] },
+        { name: "Tailwind CSS & HTML/CSS", projects: ["BAANHEM Shopping", "All Projects"] },
       ],
     },
     {
-      category: "Backend Development",
+      category: "Backend & AI Services",
       icon: ServerCog,
       skills: [
-        { name: "Node.js", projects: ["BAANHEM Shopping"] },
         {
           name: "Java Spring Boot",
-          projects: ["Online Store", "E-Commerce System"],
+          projects: ["Smart Job Finder", "Online Store", "E-Commerce System"],
         },
-        { name: ".NET Core", projects: ["Product Management"] },
-        { name: "REST API", projects: ["Product Management", "Online Store"] },
+        { name: "Python / FastAPI", projects: ["Smart Job Finder (AI Services)"] },
+        { name: "Express / Node.js & NestJS", projects: ["FinFlow", "BAANHEM Shopping"] },
+        {
+          name: "Laravel (PHP) & ASP.NET / .NET Core",
+          projects: ["FPT IS Internship", "Texpo Internship", "Product Management"],
+        },
+        {
+          name: "REST API, JWT, RBAC & WebSocket",
+          projects: ["Smart Job Finder", "FPT IS Internship", "E-Commerce System"],
+        },
         { name: "Design Patterns", projects: ["E-Commerce System"] },
       ],
     },
@@ -33,36 +46,32 @@ export const Skills = () => {
       icon: Smartphone,
       skills: [
         {
-          name: "Flutter",
-          projects: ["Homeify", "Email Simulator", "Product Management"],
+          name: "Flutter & Dart",
+          projects: ["FPT IS Internship", "Texpo Internship", "Smart Job Finder", "Homeify"],
         },
-        {
-          name: "Dart",
-          projects: ["Homeify", "Email Simulator", "Product Management"],
-        },
-        { name: "Firebase", projects: ["Homeify", "Email Simulator"] },
-        { name: "Cloud Functions", projects: ["Email Simulator"] },
+        { name: "Android Development (Java)", projects: ["Mobile Coursework"] },
+        { name: "Firebase & Firestore", projects: ["Homeify", "Email Simulator"] },
       ],
     },
     {
-      category: "Database & Storage",
+      category: "Database & Caching",
       icon: Database,
       skills: [
-        { name: "MySQL", projects: ["Online Store", "Product Management"] },
+        { name: "MySQL", projects: ["Smart Job Finder", "FPT IS Internship", "Online Store"] },
+        { name: "Redis", projects: ["Smart Job Finder", "FinFlow", "Online Store"] },
         {
-          name: "MongoDB",
-          projects: ["BAANHEM Shopping", "E-Commerce System"],
+          name: "MongoDB & PostgreSQL",
+          projects: ["E-Commerce System", "BAANHEM Shopping", "FinFlow"],
         },
-        { name: "Firestore", projects: ["Email Simulator"] },
       ],
     },
     {
-      category: "DevOps & Tools",
+      category: "DevOps & AI Tools",
       icon: Wrench,
       skills: [
-        { name: "Docker", projects: ["Online Store", "BAANHEM Shopping"] },
-        { name: "Git", projects: ["All Projects"] },
-        { name: "Repository Pattern", projects: ["Product Management"] },
+        { name: "Docker & Git", projects: ["Smart Job Finder", "Online Store", "All Projects"] },
+        { name: "Postman & Debugging", projects: ["FPT IS Internship", "API Testing"] },
+        { name: "AI-Assisted Development", projects: ["ChatGPT", "Claude Code", "Antigravity"] },
       ],
     },
   ];
